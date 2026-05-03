@@ -15,7 +15,6 @@ The joint (kernel, C, γ) grid search, both HOG ablation studies, the F1-optimal
 | Regularisation (C) | 0.01 |
 | Gamma (γ) | 0.0464 |
 | Class weighting | `class_weight="balanced"` |
-| Decision threshold | 0.29 (F1-optimal, tuned on out-of-fold probabilities) |
 | HOG orientation bins | 11 |
 | HOG pixels per cell | 8 × 8 |
 | HOG cells per block | 3 × 3 |
